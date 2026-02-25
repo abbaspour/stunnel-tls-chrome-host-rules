@@ -1,0 +1,5 @@
+*.pid
+.idea/
+*.crt
+*.key
+*.pem
